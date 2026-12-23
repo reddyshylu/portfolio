@@ -55,6 +55,11 @@ export default function Page() {
           </BlurFade>
         </div>
       </section>
+      <section id="projects">
+        <BlurFade delay={BLUR_FADE_DELAY * 5}>
+          <ProjectsSection />
+        </BlurFade>
+      </section>
       <section id="work">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 5}>
@@ -73,7 +78,7 @@ export default function Page() {
           <div className="flex flex-col gap-8">
             {DATA.education.map((education, index) => (
               <BlurFade
-                key={education.school}
+                key={education.school + education.degree}
                 delay={BLUR_FADE_DELAY * 8 + index * 0.05}
               >
                 <Link
@@ -104,7 +109,9 @@ export default function Page() {
                   </div>
                   <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
                     <span>
-                      {education.start} - {education.end}
+                      {education.start
+                        ? `${education.start} - ${education.end}`
+                        : education.end}
                     </span>
                   </div>
                 </Link>
@@ -120,22 +127,30 @@ export default function Page() {
           </BlurFade>
           <div className="flex flex-wrap gap-2">
             {DATA.skills.map((skill, id) => (
-              <BlurFade key={skill.name} delay={BLUR_FADE_DELAY * 10 + id * 0.05}>
+              <BlurFade key={skill} delay={BLUR_FADE_DELAY * 10 + id * 0.02}>
                 <div className="border bg-background border-border ring-2 ring-border/20 rounded-xl h-8 w-fit px-4 flex items-center gap-2">
-                  {skill.icon && <skill.icon className="size-4 rounded overflow-hidden object-contain" />}
-                  <span className="text-foreground text-sm font-medium">{skill.name}</span>
+                  <span className="text-foreground text-sm font-medium">{skill}</span>
                 </div>
               </BlurFade>
             ))}
           </div>
         </div>
       </section>
-      <section id="projects">
-        <BlurFade delay={BLUR_FADE_DELAY * 11}>
-          <ProjectsSection />
-        </BlurFade>
+      <section id="certifications">
+        <div className="flex min-h-0 flex-col gap-y-4">
+          <BlurFade delay={BLUR_FADE_DELAY * 10}>
+            <h2 className="text-xl font-bold">Certifications & Publications</h2>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 10.5}>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-muted-foreground">
+              {DATA.certifications.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </BlurFade>
+        </div>
       </section>
-      <section id="hackathons">
+      <section id="journey-wrapper">
         <BlurFade delay={BLUR_FADE_DELAY * 13}>
           <HackathonsSection />
         </BlurFade>

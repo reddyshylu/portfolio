@@ -80,7 +80,7 @@ export function ProjectCard({
           ) : image ? (
             <ProjectImage src={image} alt={title} />
           ) : (
-            <div className="w-full h-48 bg-muted" />
+            <div className="w-full h-16 bg-linear-to-r from-muted via-muted/60 to-muted" />
           )}
         </Link>
         {links && links.length > 0 && (

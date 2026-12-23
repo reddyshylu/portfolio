@@ -1,47 +1,27 @@
-<div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
-</div>
+# Shailaja Lakshmana Reddy: Portfolio
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+Personal portfolio of Shailaja Lakshmana Reddy, applied AI developer building safe, tested AI
+agents for healthcare. It shows my RAG and multi-agent projects, work at Virginia Commonwealth
+University and the Gen Academy "Mastering Agentic AI" journey.
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+- GitHub: https://github.com/reddyshylu
+- LinkedIn: https://www.linkedin.com/in/shaila-lakshmana-reddy-74465427/
 
-# Features
+## Edit the content
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Includes a blog
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+All text lives in one file: `src/data/resume.tsx` (about, skills, projects, work, education,
+learning journey, certifications).
 
-# Getting Started Locally
+## Run locally
 
-1. Clone this repository to your local machine:
+```
+npm install
+npm run dev
+```
 
-   ```bash
-   git clone https://github.com/dillionverma/portfolio
-   ```
+Then open http://localhost:3000.
 
-2. Move to the cloned directory
+## Credits
 
-   ```bash
-   cd portfolio
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   pnpm install
-   ```
-
-4. Start the local Server:
-
-   ```bash
-   pnpm dev
-   ```
-
-5. Open the [Config file](./src/data/resume.tsx) and make changes
-
-# License
-
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+Built on the open-source [Magic UI portfolio template](https://github.com/magicuidesign/portfolio)
+by Dillion Verma (MIT License, see `LICENSE`). Design from the template; all text and projects are my own.
