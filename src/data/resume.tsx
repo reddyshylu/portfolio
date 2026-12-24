@@ -11,8 +11,7 @@ const source = (repo: string) => ({
 export const DATA = {
   name: "Shailaja Lakshmana Reddy",
   initials: "SR",
-  // Change to the live address when the site is deployed.
-  url: "http://localhost:3000",
+  url: "https://shailaja-reddy.vercel.app",
   location: "Richmond, VA",
   locationLink: "https://www.google.com/maps/place/Richmond,+VA",
   description:
